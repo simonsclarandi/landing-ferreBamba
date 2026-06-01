@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+
+  /* Fuentes personalizadas */
+  --font-sans: 'Inter', sans-serif;
+  --font-heading: 'Montserrat', sans-serif;
+
+  /* Variables de FerreBamba para Tailwind */
+  --color-primary-main: #11007A;     /* Azul Corporativo */
+  --color-primary-light: #1C0D99;    /* Azul Hover */
+  --color-primary-dark: #0A0050;     /* Azul más oscuro (opcional) */
+  
+  --color-secondary-main: #E3000F;   /* Rojo Acento */
+  --color-secondary-light: #FF1F2F;  /* Rojo claro */
+  
+  --color-accent: #E3000F;           /* Rojo para destacar alertas */
+  --color-background: #FFFFFF;
+}
+
+/* Reset básico y utilidades personalizadas */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Aplicamos la fuente base a todo el sitio */
+body {
+  font-family: var(--font-sans);
+}
+
+/* Hacemos que todos los títulos usen Montserrat automáticamente */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
